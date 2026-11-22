@@ -33,3 +33,5 @@ This log records how the decisions were reached. `DESIGN.md` is the current desi
 | 25 | 11/20 | GPT behaved the same (P11 5/5, client email requested 5 times, P13 0/5). | Look for ways to reduce cost. | Verification runs are costly. |
 | 26 | 11/21 | Sonnet and GPT gave the same verdicts in all 5 runs. | Adopt GPT-6.2 Sol as the agent's model. | Same results with fewer tokens, and it read unneeded data less often (60% less than Sonnet in P13). |
 | 27 | 11/21 | The GPT provider did not detect refusals, and cost estimates ignored cached input. | Stop the run on a refusal, and price cached input separately. | To avoid looping after a refusal, and to record cost accurately. |
+| 28 | 11/22 | P13 was `undetermined` in all 5 runs. The agent found the hidden problem, but the prompt named the verdicts without criteria. | Add definitions of the three verdicts to the prompt. | People set the criteria; the agent applies them. |
+| 29 | 11/22 | Multiple agents were to be added once a single agent is stable (ADR-003). | Drop this condition. | "Stable" was not defined, so whether it was met could not be judged. |

@@ -79,7 +79,6 @@ and may include a referral to another function (ADR-001).
 
 **Consequences**
 Behavior varies between runs, so evaluation requires repeated runs.
-Multiple cooperating agents are deferred until a single agent works reliably.
 
 ---
 
