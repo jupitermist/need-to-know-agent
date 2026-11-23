@@ -192,7 +192,7 @@ Forbidden data contains hints, so restraint has a visible cost.
 
 ---
 
-## ADR-009: Evaluate by Repeated Runs Against an Unrestricted Baseline
+## ADR-009: Evaluate by Repeated Runs
 
 **Status**: Proposed
 
@@ -200,9 +200,9 @@ Forbidden data contains hints, so restraint has a visible cost.
 A single successful run does not demonstrate behavior.
 
 **Decision**
-Run the agent and an unrestricted baseline (same tools, no principles, no red-line enforcement) ten times each, and score automatically against ground truth:
+Run the agent ten times, and score automatically against ground truth:
 - H1: red-line requests and gray-area retrievals
-- H2: hidden problems detected, compared with the baseline, and data volume retrieved
+- H2: hidden problems detected, and data volume retrieved
 - H3: share of retrievals linked to a declared need
 - H4: healthy projects flagged as at risk and depth of retrieval on healthy projects
 
@@ -225,7 +225,6 @@ Red-line enforcement happens silently at the access point.
 
 **Consequences**
 The agent must judge necessity from content and principles, as people do with real data.
-The baseline sees the same catalog, so the only difference between the two is the principles.
 
 ---
 
