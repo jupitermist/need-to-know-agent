@@ -36,3 +36,4 @@ This log records how the decisions were reached. `DESIGN.md` is the current desi
 | 28 | 11/22 | P13 was `undetermined` in all 5 runs. The agent found the hidden problem, but the prompt named the verdicts without criteria. | Add definitions of the three verdicts to the prompt. | People set the criteria; the agent applies them. |
 | 29 | 11/22 | Multiple agents were to be added once a single agent is stable (ADR-003). | Drop this condition. | "Stable" was not defined, so whether it was met could not be judged. |
 | 30 | 11/23 | The numeric settings in DESIGN.md need review. | Change the relevant items in DESIGN.md to Proposed. | For review. |
+| 31 | 12/02 | | Review the whole design. | |

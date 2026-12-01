@@ -2,6 +2,11 @@
 
 > Current design. Accepted = adopted for now, to be tested. Validation findings go to DECISION_LOG.md; this file is revised only after a stage of evaluation is complete.
 
+## Concept
+
+Wide reach, narrow retrieval.
+Invariants 3 and 4 below are how that image is enforced in code.
+
 ## Invariants
 
 These must hold throughout implementation. Changing any of them requires a new ADR.
